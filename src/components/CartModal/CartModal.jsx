@@ -16,12 +16,12 @@ const categorizedAddons = [
 
 const products = {
   espetinhos: [
-    { id: 1, name: 'Pão de Alho', price: 7.00, totalItemPrice: 7.00 },
+    { id: 1, name: 'Pão de Alho', price: 8.00, totalItemPrice: 8.00 },
     { id: 2, name: 'Frango', price: 9.00, totalItemPrice: 9.00 },
     { id: 3, name: 'Porco', price: 9.00, totalItemPrice: 9.00 },
     { id: 4, name: 'Coração', price: 10.00, totalItemPrice: 10.00 },
     { id: 5, name: 'Queijo Coalho', price: 10.00, totalItemPrice: 10.00 },
-    { id: 6, name: 'Carne Alcatra', price: 10.00, totalItemPrice: 10.00 },
+    { id: 6, name: 'Carne Alcatra', price: 12.00, totalItemPrice: 12.00 },
     { id: 7, name: 'Linguiça', price: 10.00, totalItemPrice: 10.00 },
     ],
   lanches: [
@@ -41,12 +41,12 @@ const products = {
   ],
   bebidas: [
     { id: 23, name: 'Guaraná Antarctica 2 L', price: 16.00, totalItemPrice: 16.00 },
-    { id: 24, name: 'Guaraná Antarctica 600ml', price: 9.00, totalItemPrice: 9.00 },
+    { id: 24, name: 'Guaraná Antarctica 600ml', price: 10.00, totalItemPrice: 10.00 },
     { id: 25, name: 'Guaraná Antarctica lata', price: 7.00, totalItemPrice: 7.00 },
     { id: 26, name: 'Coca-cola sem açucar 2 L', price: 15.00, totalItemPrice: 15.00 },
     { id: 27, name: 'Coca-cola 2 L', price: 15.00, totalItemPrice: 15.00 },
-    { id: 28, name: 'Coca-cola sem açucar 600ml', price: 9.00, totalItemPrice: 9.00 },
-    { id: 29, name: 'Coca-cola 600ml', price: 9.00, totalItemPrice: 9.00 },
+    { id: 28, name: 'Coca-cola sem açucar 600ml', price: 10.00, totalItemPrice: 10.00 },
+    { id: 29, name: 'Coca-cola 600ml', price: 10.00, totalItemPrice: 10.00 },
     { id: 30, name: 'Coca-cola lata sem açúcar', price: 7.00, totalItemPrice: 7.00 },
     { id: 31, name: 'Coca-cola Lata', price: 7.00, totalItemPrice: 7.00 },
     { id: 32, name: 'Água sem gás', price: 4.00, totalItemPrice: 4.00 },
